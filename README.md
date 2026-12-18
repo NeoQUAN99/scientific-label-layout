@@ -25,7 +25,6 @@ python demo.py C:/Windows/Fonts/msyh.ttc output
 
 Correct labels in scientific PNG and SVG figures using approved text, fonts, placement boxes and protected regions. The example fixes “Lenght”, adds Chinese and English labels, and preserves the arrow. Supply the translation and scientific units yourself.
 
-**Competition result**　100/100 for label correction and bilingual layout in the second round of the Bohrium Playground competition at Beijing University of Chemical Technology. The six core scripts and two original Chinese documents match the scored submission. The quick start and example were added for this release.
 
 ### Quick start
 
